@@ -1,18 +1,18 @@
-# Ian Xiaohei Illustrations
+# Shanhu Illustrations
 
 > 把中文文章里的判断、流程、状态和隐喻，变成一张张白底、手绘、怪诞但清爽的正文配图。
 >
-> 16:9 横版 | 小黑 IP | 纯白手绘 | 少量红橙蓝中文批注 | Codex Skill
+> 16:9 横版 | 杉互 IP | 纯白手绘 | 少量红橙蓝中文批注 | Codex Skill
 
 ---
 
 ## 这个仓库是什么?
 
-Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
+Shanhu Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
 
 它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、流程、结构、状态或隐喻，变成一张有记忆点的 16:9 手绘解释图。
 
-默认视觉 IP 是“小黑”：一个黑色实心、白点眼、细腿、空表情的小角色。小黑不是吉祥物，不是贴纸，也不是站在角落里的装饰物，而是正在认真参与系统运转的荒诞工作者。
+默认视觉 IP 是“杉互”：一个高耸杉树冠绿发、暖桃色圆角梯形脸、大圆耳、粉色腮红、圆鼓小身体、带绿金标识的 2D 角色。杉互必须参与核心动作；主色调、发型、脸型与标志元素固定，衣服、场景、动作和表情可随主题变化。
 
 一句话：**让 AI 不只是“配一张图”，而是把文章里的一个关键认知动作画出来。**
 
@@ -30,9 +30,9 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 
 不适合：
 
-- 想要商业插画、品牌 KV 或精致扁平插画的人
+- 需要完整品牌 KV 或与本文配图结构无关的商业海报的人
 - 想要传统 PPT 信息图、复杂架构图或流程图的人
-- 想要儿童卡通、可爱 IP、表情包风格的人
+- 需要 3D、写实人物或与官方杉互造型无关的角色的人
 - 想把大量正文、长段解释或完整课程页塞进一张图里的人
 - 需要严格可编辑矢量源文件的人
 
@@ -44,7 +44,7 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 
 - 16:9 横版正文配图
 - 一篇文章的 4-8 张 shot list
-- 每张图的主题、核心意思、结构类型、小黑动作和中文标注建议
+- 每张图的主题、核心意思、结构类型、杉互动作和中文标注建议
 - 最终 PNG 图片，保存到 workspace 的 `assets/<article-slug>-illustrations/`
 
 默认不输出：
@@ -58,17 +58,19 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 
 ## 视觉风格
 
-这个 skill 默认使用 Ian 的“小黑怪诞正文配图”风格：
+这个 skill 使用公司杉互 2D IP 与纯白概念场景：
 
 - 纯白背景，不要纸纹、米色、阴影、渐变
-- 黑色手绘线稿，细线，轻微抖动
+- 深色清晰描边、2D 平涂，保持官方角色轮廓
 - 大量留白，主体只占画面约 40%-60%
 - 少量红色、橙色、蓝色中文手写批注
 - 一张图只表达一个核心动作、结构、状态或隐喻
-- 小黑必须参与核心动作，不能只是装饰
-- 怪诞、有创意、清爽，但不幼稚、不卖萌
+- 杉互必须参与核心动作，不能只是装饰
+- 怪诞、有创意、清爽，角色亲和阳光，保持官方身份
 
 ---
+
+角色身份以 `ian-xiaohei-illustrations/assets/ip/` 官方 2D 参考为准，每次生成传入至少一张；构图样例仍只作低频校准。文件夹与 `$ian-xiaohei-illustrations` 调用名称保留兼容，显示形象已替换为杉互。
 
 ## 示例效果
 
@@ -113,8 +115,8 @@ Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中�
 克隆仓库：
 
 ```bash
-git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git
-cd ian-xiaohei-illustrations
+git clone https://github.com/yixuan0721/shanhu-illustrations.git
+cd shanhu-illustrations
 ```
 
 复制 skill 到 Codex skills 目录：
@@ -127,7 +129,7 @@ cp -R ./ian-xiaohei-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 安装后，在 Codex 里使用：
 
 ```text
-Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张小黑怪诞正文配图。
+Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张杉互怪诞正文配图。
 ```
 
 ---
@@ -139,7 +141,7 @@ Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张小黑�
 ```text
 Use $ian-xiaohei-illustrations 先不要生图。
 请分析下面这篇文章哪里值得配图，输出 5 张左右的 shot list。
-每张图写清楚：放在哪段后、主题、核心意思、结构类型、小黑在做什么、建议中文标注词。
+每张图写清楚：放在哪段后、主题、核心意思、结构类型、杉互在做什么、建议中文标注词。
 
 <粘贴文章>
 ```
@@ -147,8 +149,8 @@ Use $ian-xiaohei-illustrations 先不要生图。
 ### 直接生成正文配图
 
 ```text
-Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张小黑怪诞正文配图。
-要求：16:9 横版、纯白背景、黑色手绘线稿、少量红橙蓝中文手写批注。
+Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张杉互怪诞正文配图。
+要求：16:9 横版、纯白背景、深色清晰描边、2D 平涂、少量红橙蓝中文手写批注。
 
 <粘贴文章>
 ```
@@ -157,7 +159,7 @@ Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张小黑怪诞正�
 
 ```text
 Use $ian-xiaohei-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去”生成一张正文配图。
-画面要怪诞但清爽，小黑必须承担核心动作。
+画面要怪诞但清爽，杉互必须承担核心动作。
 ```
 
 ### 去掉图里的标题或错误文字
@@ -179,9 +181,9 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
 3. 先输出 shot list：每张图只选一个认知锚点
 4. 为每张图选择结构类型：Workflow、系统局部、前后对比、角色状态、概念隐喻、方法分层、地图路线或小漫画分镜
 5. 重新发明一个低科技、怪诞但成立的物理隐喻
-6. 让小黑承担核心动作
+6. 让杉互承担核心动作
 7. 每张图单独调用图像模型生成
-8. 按 QA checklist 检查：白底、留白、小黑动作、中文标注、非 PPT 感、非旧案例复刻
+8. 按 QA checklist 检查：白底、留白、杉互动作、中文标注、非 PPT 感、非旧案例复刻
 9. 保存最终 PNG，并报告用途和路径
 
 ---
@@ -206,10 +208,11 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
     ├── agents/
     │   └── openai.yaml
     ├── assets/
+    │   ├── ip/
     │   └── examples/
     └── references/
         ├── style-dna.md
-        ├── xiaohei-ip.md
+        ├── shanhu-ip.md
         ├── composition-patterns.md
         ├── prompt-template.md
         └── qa-checklist.md
@@ -229,8 +232,8 @@ ian-xiaohei-illustrations/
 
 - 图片里的中文文字越短越稳定。
 - 每张图只讲一个核心结构，不要把文章做成说明书。
-- 小黑必须承担核心动作；如果去掉小黑画面仍然完全成立，说明小黑太装饰了。
-- 示例图只用于校准线条密度、留白、颜色克制和小黑参与方式，不要复刻构图。
+- 杉互必须承担核心动作；如果去掉杉互画面仍然完全成立，说明杉互太装饰了。
+- 示例图只用于校准线条密度、留白、颜色克制和杉互参与方式，不要复刻构图。
 - AI 图像模型可能出现错字、幻觉标签、风格漂移或多余标题，生成后需要检查。
 - 如果中文错字严重，优先减少标注词并重生成。
 
