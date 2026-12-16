@@ -70,7 +70,7 @@ Shanhu Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文�
 
 ---
 
-角色身份以 `ian-xiaohei-illustrations/assets/ip/` 官方 2D 参考为准，每次生成传入至少一张；构图样例仍只作低频校准。文件夹与 `$ian-xiaohei-illustrations` 调用名称保留兼容，显示形象已替换为杉互。
+角色身份以 `shanhu-illustrations/assets/ip/` 官方 2D 参考为准，每次生成传入至少一张；构图样例仍只作低频校准。技能目录为 `shanhu-illustrations`，调用名为 `$shanhu-illustrations`。
 
 ## 示例效果
 
@@ -123,13 +123,13 @@ cd shanhu-illustrations
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R ./ian-xiaohei-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
+cp -R ./shanhu-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
 
 安装后，在 Codex 里使用：
 
 ```text
-Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张杉互怪诞正文配图。
+Use $shanhu-illustrations 为这篇中文文章设计并生成 5 张杉互怪诞正文配图。
 ```
 
 ---
@@ -139,7 +139,7 @@ Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张杉互�
 ### 只做配图规划
 
 ```text
-Use $ian-xiaohei-illustrations 先不要生图。
+Use $shanhu-illustrations 先不要生图。
 请分析下面这篇文章哪里值得配图，输出 5 张左右的 shot list。
 每张图写清楚：放在哪段后、主题、核心意思、结构类型、杉互在做什么、建议中文标注词。
 
@@ -149,7 +149,7 @@ Use $ian-xiaohei-illustrations 先不要生图。
 ### 直接生成正文配图
 
 ```text
-Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张杉互怪诞正文配图。
+Use $shanhu-illustrations 把下面这篇文章生成 4 张杉互怪诞正文配图。
 要求：16:9 横版、纯白背景、深色清晰描边、2D 平涂、少量红橙蓝中文手写批注。
 
 <粘贴文章>
@@ -158,14 +158,14 @@ Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张杉互怪诞正�
 ### 为单个概念生成一张图
 
 ```text
-Use $ian-xiaohei-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去”生成一张正文配图。
+Use $shanhu-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去”生成一张正文配图。
 画面要怪诞但清爽，杉互必须承担核心动作。
 ```
 
 ### 去掉图里的标题或错误文字
 
 ```text
-Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
+Use $shanhu-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
 ```
 
 更多示例见 [examples/prompts.md](examples/prompts.md)。
@@ -203,7 +203,7 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
 │   │   ├── 02-sort-by-purpose.png
 │   │   └── ...
 │   └── prompts.md
-└── ian-xiaohei-illustrations/
+└── shanhu-illustrations/
     ├── SKILL.md
     ├── agents/
     │   └── openai.yaml
@@ -221,7 +221,7 @@ Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流�
 真正需要安装到 Codex 的是子目录：
 
 ```text
-ian-xiaohei-illustrations/
+shanhu-illustrations/
 ```
 
 根目录的 README、LICENSE、NOTICE 和 examples 是 GitHub 分享文档。
